@@ -1,7 +1,5 @@
 # :handbag: Bags Kata :handbag:
 
-## Resources
-
 These instructions where extracted from Codurance website. The link to the original instructions can be found in the link bellow.
 
 [![Web](https://img.shields.io/badge/Codurance-Website-14a1f0?style=for-the-badge&logo=web&logoColor=white&labelColor=101010)](https://www.codurance.com/katas/bags)
@@ -69,4 +67,4 @@ The main objective is to practice TDD and the SOLID principles.
 
 ## Visit my GitHub profile to see all solved katas 🚀
 
-[![Web](https://img.shields.io/badge/GitHub-Dimanu.py-14a1f0?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/dimanu-py/python-code-katas)
+[![Web](https://img.shields.io/badge/GitHub-Dimanu.py-14a1f0?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/orgs/dimanu-katas/repositories)
